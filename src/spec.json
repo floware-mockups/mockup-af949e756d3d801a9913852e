@@ -1,0 +1,182 @@
+{
+  "title": "Catalogo dei corsi di formazione",
+  "description": "Consulta i corsi interni, verifica disponibilità e calendario e registra le nuove proposte formative.",
+  "accent": "indigo",
+  "pages": [
+    {
+      "id": "catalogo-corsi",
+      "title": "Catalogo corsi",
+      "description": "Corsi disponibili suddivisi per area, con docente, date e posti residui.",
+      "metrics": [
+        {
+          "label": "Corsi in catalogo",
+          "value": "8"
+        },
+        {
+          "label": "Posti disponibili",
+          "value": "74"
+        }
+      ],
+      "columns": [
+        "Titolo",
+        "Categoria",
+        "Docente",
+        "Data",
+        "Posti disponibili"
+      ],
+      "rows": [
+        [
+          "Scrittura chiara",
+          "Comunicazione",
+          "Lumo Riva",
+          "12/06/2026",
+          "8"
+        ],
+        [
+          "Dati per le decisioni",
+          "Analisi",
+          "Vela Neri",
+          "13/06/2026",
+          "12"
+        ],
+        [
+          "Accoglienza efficace",
+          "Servizi",
+          "Nubi Sarti",
+          "16/06/2026",
+          "6"
+        ],
+        [
+          "Strumenti collaborativi",
+          "Digitale",
+          "Timo Lari",
+          "17/06/2026",
+          "10"
+        ],
+        [
+          "Progetti in pratica",
+          "Gestione",
+          "Leda Valli",
+          "18/06/2026",
+          "9"
+        ],
+        [
+          "Comunicazione accessibile",
+          "Comunicazione",
+          "Rivo Celi",
+          "19/06/2026",
+          "7"
+        ],
+        [
+          "Archivi ordinati",
+          "Digitale",
+          "Mira Felli",
+          "22/06/2026",
+          "11"
+        ],
+        [
+          "Incontri produttivi",
+          "Gestione",
+          "Sole Dardi",
+          "23/06/2026",
+          "11"
+        ]
+      ],
+      "form": [
+        "Titolo",
+        "Categoria",
+        "Docente",
+        "Data",
+        "Posti disponibili"
+      ]
+    },
+    {
+      "id": "calendario-formativo",
+      "title": "Calendario formativo",
+      "description": "Consulta le prossime sessioni e i posti ancora liberi.",
+      "metrics": [
+        {
+          "label": "Sessioni in programma",
+          "value": "8"
+        },
+        {
+          "label": "Sessioni esaurite",
+          "value": "1"
+        }
+      ],
+      "columns": [
+        "Titolo",
+        "Categoria",
+        "Docente",
+        "Data",
+        "Posti disponibili"
+      ],
+      "rows": [
+        [
+          "Bilancio dei progetti",
+          "Gestione",
+          "Leda Valli",
+          "24/06/2026",
+          "5"
+        ],
+        [
+          "Scrivere per tutti",
+          "Comunicazione",
+          "Lumo Riva",
+          "25/06/2026",
+          "0"
+        ],
+        [
+          "Dati e indicatori",
+          "Analisi",
+          "Vela Neri",
+          "26/06/2026",
+          "8"
+        ],
+        [
+          "Pratiche digitali",
+          "Digitale",
+          "Timo Lari",
+          "29/06/2026",
+          "13"
+        ],
+        [
+          "Ascolto e accoglienza",
+          "Servizi",
+          "Nubi Sarti",
+          "30/06/2026",
+          "4"
+        ],
+        [
+          "Facilitare riunioni",
+          "Gestione",
+          "Sole Dardi",
+          "01/07/2026",
+          "9"
+        ],
+        [
+          "Documenti accessibili",
+          "Comunicazione",
+          "Rivo Celi",
+          "02/07/2026",
+          "7"
+        ],
+        [
+          "Ricerca negli archivi",
+          "Digitale",
+          "Mira Felli",
+          "03/07/2026",
+          "6"
+        ]
+      ],
+      "form": [
+        "Titolo",
+        "Categoria",
+        "Docente",
+        "Data",
+        "Posti disponibili"
+      ]
+    }
+  ],
+  "layout": "schede"
+}
